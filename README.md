@@ -2,7 +2,7 @@
 
 # Install and Configure iSCSI: Step by Step Guide
 
-**By Sujal Lamichhane** ·
+**By Sujal Lamichhane** 
 
 ---
 
